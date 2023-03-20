@@ -1,0 +1,12 @@
+# Articles read, videos and Documentaries watched to increase my knowledge
+
+## Documentaries and Videos
+1. React.js: The Documentary
+2. Mike Cohen  https://www.agilealliance.org/agile101/agile-basics/agile-planning-project-management/
+
+
+
+## Articles
+1. Class reading on Agile, including Agile Manifesto
+2. The Age of Agil must end  https://uxdesign.cc/the-age-of-agile-must-end-bc89c0f084b7
+3. React with TypeScript of JavaScript: Which is Better?
