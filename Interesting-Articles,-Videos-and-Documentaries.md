@@ -1,4 +1,4 @@
-# Articles read, videos and Documentaries watched to increase my knowledge
+# Notable Articles read, videos and Documentaries watched
 
 ## Documentaries and Videos
 1. React.js: The Documentary https://youtu.be/8pDqJVdNa44
